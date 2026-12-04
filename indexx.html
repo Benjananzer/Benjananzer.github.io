@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Benjamin Nanzer · Portafolio</title>
+<meta name="description" content="Portafolio de Benjamin Nanzer, estudiante de Desarrollo de Software en Santa Fe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e7;--panel:#fffdf8;--ink:#1f2a24;--mut:#5b655e;--acc:#2a6b4c;--line:#ddd5c3;--sig:#c8553d;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#111a15;--panel:#1a251f;--ink:#ece8dc;--mut:#a5b0a6;--acc:#7fd1a0;--line:#2b3a31;--sig:#f2906f;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "DM Sans",system-ui,sans-serif}
+a{color:var(--acc)}
+a:focus-visible{outline:3px solid var(--sig);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.4rem}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0;flex-wrap:wrap}
+header.top b{font:800 1.1rem "Fraunces",Georgia,serif}
+nav a{margin-left:1.2rem;color:var(--mut);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--acc)}
+.hero{padding:3.5rem 0 3rem}
+.hero h1{font:800 clamp(3rem,11vw,7.5rem)/.92 "Fraunces",Georgia,serif;letter-spacing:-.035em;margin:0 0 1.4rem}
+.hero h1 span{display:block;color:var(--acc);font-style:italic}
+.hero p{max-width:34rem;font-size:1.2rem;color:var(--mut);margin:0 0 1.6rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid var(--acc)}
+.btn.main{background:var(--acc);color:var(--bg)}
+section{padding:2.6rem 0;border-top:2px solid var(--line)}
+h2::after{content:"";display:block;width:2.6rem;height:4px;border-radius:2px;background:var(--sig);margin-top:.35rem}
+.card.exp{border-left:6px solid var(--sig)}
+h2{font:800 1.9rem "Fraunces",Georgia,serif;margin:0 0 .4rem}
+.sub{color:var(--mut);margin:0 0 1.6rem}
+.proj{display:grid;gap:1.2rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 0 var(--line);padding:1.3rem 1.4rem}
+.card h3{font:700 1.25rem "Fraunces",Georgia,serif;margin:0 0 .2rem}
+.tag{color:var(--mut);font-size:.95rem;margin:0 0 .6rem}
+.card p{margin:0 0 .7rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.chips li{font-size:.88rem;font-weight:600;padding:.15rem .65rem;border:1px solid var(--acc);border-radius:99px;color:var(--acc)}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.4rem}
+.stack h3{font:700 1rem "Fraunces",Georgia,serif;margin:0 0 .4rem}
+.stack ul{margin:0;padding-left:1.1rem;color:var(--mut)}
+.contact a{font-weight:600}
+@media (max-width:560px){nav a{margin:0 1rem 0 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <b>Benjamin Nanzer</b>
+  <nav aria-label="Secciones"><a href="#experiencia">Experiencia</a><a href="#proyectos">Proyectos</a><a href="#tecnologias">Tecnologías</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1>Benjamin <span>Nanzer</span></h1>
+  <p>Estudiante de Desarrollo de Software en Santa Fe. Hago sistemas web y móviles con Java, Spring Boot, JavaScript y React, y ya publiqué una tienda online para un negocio real.</p>
+  <div class="btns">
+    <a class="btn main" href="#proyectos">Ver proyectos</a>
+    <a class="btn" href="https://github.com/Benjananzer">GitHub</a>
+  </div>
+</div>
+
+<section id="experiencia">
+  <h2>Experiencia</h2>
+  <p class="sub">Trabajo actual.</p>
+  <article class="card exp">
+    <h3>Desarrollo web para un local</h3>
+    <p class="tag">Colaboración · En curso</p>
+    <p>Estoy ayudando a una persona cercana con la página web de su local y con un catálogo de productos para viviendas.</p>
+    <ul class="chips"><li>Página web</li><li>Catálogo de productos</li></ul>
+  </article>
+</section>
+
+<section id="proyectos">
+  <h2>Proyectos</h2>
+  <p class="sub">Personales y de la carrera.</p>
+  <div class="proj">
+    <article class="card">
+      <h3>Rumat Parfums</h3>
+      <p class="tag">Tienda online para un negocio real</p>
+      <p>Catálogo de perfumes con filtros, buscador y carrito. El dueño carga productos, stock, descuentos y fotos desde un panel de administración con contraseña, y revisa los pedidos. Está publicada y funcionando.</p>
+      <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Neon</li><li>Vercel</li></ul>
+    </article>
+    <article class="card">
+      <h3>Sistema de reservas de alojamientos</h3>
+      <p class="tag">Proyecto grupal de la carrera</p>
+      <p>Aplicación para publicar alojamientos y reservarlos. Tiene registro e inicio de sesión, catálogo, calendario y reservas recibidas. Mi parte incluyó el frontend con validaciones y el manejo de datos en JSON.</p>
+      <ul class="chips"><li>HTML</li><li>JavaScript</li><li>Spring Boot</li><li>JSON</li></ul>
+    </article>
+    <article class="card">
+      <h3>Torneo de fútbol amateur</h3>
+      <p class="tag">Proyecto integrador grupal</p>
+      <p>App móvil para seguir una liga: partidos, equipos y estadísticas, con un acceso de administrador para gestionar partidos y equipos. Conectada a un backend propio y a una base de datos modelada por el grupo.</p>
+      <ul class="chips"><li>React Native</li><li>Expo</li><li>Spring Boot</li></ul>
+    </article>
+    <article class="card">
+      <h3>Sistema de gestión de turnos médicos</h3>
+      <p class="tag">Proyecto grupal con compañeros</p>
+      <p>Proyecto en equipo de cuatro integrantes sobre la gestión de turnos médicos. En el Drive está la documentación completa: el equipo, la idea, el proyecto y las conclusiones.</p>
+      <ul class="chips"><li>Trabajo en equipo</li><li>Documentación</li></ul>
+      <p style="margin:.8rem 0 0"><a href="https://drive.google.com/drive/folders/1Yfz83AvzQvnemDZUAzh5VqOqw0yn3t7s" target="_blank" rel="noopener">Ver proyecto en Drive</a></p>
+    </article>
+    <article class="card">
+      <h3>Plan de pruebas de OpenLodge</h3>
+      <p class="tag">Trabajo grupal, rol de Tester</p>
+      <p>Plan de pruebas completo de un sistema de reservas de alojamientos: casos de prueba y documentación entregada en PDF y Excel.</p>
+      <ul class="chips"><li>Testing</li><li>QA</li><li>Excel</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="tecnologias">
+  <h2>Tecnologías</h2>
+  <p class="sub">Lo que usé en los proyectos de arriba.</p>
+  <div class="stack">
+    <div><h3>Lenguajes</h3><ul><li>Java</li><li>JavaScript</li><li>HTML y CSS</li></ul></div>
+    <div><h3>Frontend</h3><ul><li>React</li><li>React Native con Expo</li></ul></div>
+    <div><h3>Backend y datos</h3><ul><li>Spring Boot</li><li>Node.js</li><li>Bases de datos relacionales</li><li>Neon</li></ul></div>
+    <div><h3>Herramientas</h3><ul><li>Git y GitHub</li><li>Vercel</li><li>Plan de pruebas</li></ul></div>
+  </div>
+</section>
+
+<section id="formacion">
+  <h2>Formación</h2>
+  <div class="card" style="margin-top:1rem">
+    <h3>Tecnicatura en Desarrollo de Software</h3>
+    <p class="tag" style="margin:0">IES Santa Fe · Cursando 2º año</p>
+  </div>
+  <p style="margin:1rem 0 0;color:var(--mut)"><b>Idiomas:</b> español nativo, inglés técnico.</p>
+</section>
+
+<section id="contacto" class="contact">
+  <h2>Contacto</h2>
+  <p class="sub">Franck, Santa Fe. Busco una pasantía para sumar experiencia real en desarrollo.</p>
+  <p><a href="mailto:benjananzer93@gmail.com">benjananzer93@gmail.com</a><br>
+  <a href="https://github.com/Benjananzer">github.com/Benjananzer</a><br>
+  Teléfono: 3424365982</p>
+</section>
+</main>
+</div>
+</body>
+</html>

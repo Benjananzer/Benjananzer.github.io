@@ -4,47 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Benjamin Nanzer · Portafolio</title>
-<meta name="description" content="Portafolio de Benjamin Nanzer, estudiante de Desarrollo de Software en Santa Fe.">
+<meta name="description" content="Portafolio de Benjamin Nanzer, estudiante de Desarrollo de Software en Santa Fe. Sitios web en producción para negocios locales.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f1e7;--panel:#fffdf8;--ink:#1f2a24;--mut:#5b655e;--acc:#2a6b4c;--line:#ddd5c3;--sig:#c8553d;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#111a15;--panel:#1a251f;--ink:#ece8dc;--mut:#a5b0a6;--acc:#7fd1a0;--line:#2b3a31;--sig:#f2906f;color-scheme:dark}}
+:root{--bg:#f2f5f8;--panel:#fff;--ink:#14202b;--mut:#52606d;--acc:#0b6a8a;--line:#d5dde5;--sig:#d98e04;--ok:#1a8f4c;--dot:rgba(11,106,138,.16);color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1820;--panel:#16222d;--ink:#e8eef3;--mut:#9fb0be;--acc:#5cc3e2;--line:#27394a;--sig:#f0b53c;--ok:#4fd08a;--dot:rgba(92,195,226,.14);color-scheme:dark}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "DM Sans",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Source Sans 3",system-ui,sans-serif}
 a{color:var(--acc)}
-a:focus-visible{outline:3px solid var(--sig);outline-offset:3px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--sig);outline-offset:3px}
 .wrap{max-width:980px;margin:0 auto;padding:0 1.4rem}
 header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0;flex-wrap:wrap}
-header.top b{font:800 1.1rem "Fraunces",Georgia,serif}
+header.top b{font:800 1.1rem "Bricolage Grotesque",sans-serif}
 nav a{margin-left:1.2rem;color:var(--mut);text-decoration:none;font-weight:600}
 nav a:hover{color:var(--acc)}
-.hero{padding:3.5rem 0 3rem}
-.hero h1{font:800 clamp(3rem,11vw,7.5rem)/.92 "Fraunces",Georgia,serif;letter-spacing:-.035em;margin:0 0 1.4rem}
-.hero h1 span{display:block;color:var(--acc);font-style:italic}
-.hero p{max-width:34rem;font-size:1.2rem;color:var(--mut);margin:0 0 1.6rem}
+.hero{position:relative;padding:3.5rem 0 3.2rem}
+.hero::before{content:"";position:absolute;inset:0 -100vw;background-image:radial-gradient(var(--dot) 1.2px,transparent 1.4px);background-size:22px 22px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%);z-index:-1}
+.hero h1{font:800 clamp(3rem,11vw,7.5rem)/.92 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;margin:0 0 1.4rem}
+.hero h1 span{display:block;color:var(--acc)}
+.hero p{max-width:35rem;font-size:1.2rem;color:var(--mut);margin:0 0 1.6rem}
 .btns{display:flex;gap:.8rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid var(--acc)}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--acc)}
 .btn.main{background:var(--acc);color:var(--bg)}
-section{padding:2.6rem 0;border-top:2px solid var(--line)}
-h2::after{content:"";display:block;width:2.6rem;height:4px;border-radius:2px;background:var(--sig);margin-top:.35rem}
-.card.exp{border-left:6px solid var(--sig)}
-h2{font:800 1.9rem "Fraunces",Georgia,serif;margin:0 0 .4rem}
+@media (prefers-reduced-motion:no-preference){.hero h1,.hero p,.hero .btns{animation:in .7s both}.hero p{animation-delay:.12s}.hero .btns{animation-delay:.24s}@keyframes in{from{opacity:0;transform:translateY(14px)}}}
+section{padding:2.6rem 0;border-top:1px solid var(--line)}
+h2{font:800 1.9rem "Bricolage Grotesque",sans-serif;margin:0 0 .4rem}
 .sub{color:var(--mut);margin:0 0 1.6rem}
-.proj{display:grid;gap:1.2rem}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 0 var(--line);padding:1.3rem 1.4rem}
-.card h3{font:700 1.25rem "Fraunces",Georgia,serif;margin:0 0 .2rem}
-.tag{color:var(--mut);font-size:.95rem;margin:0 0 .6rem}
-.card p{margin:0 0 .7rem}
+.grid{display:grid;gap:1.4rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.body{padding:1.3rem 1.4rem 1.4rem}
+.card h3{font:700 1.3rem "Bricolage Grotesque",sans-serif;margin:0 0 .2rem}
+.tag{color:var(--mut);font-size:.95rem;margin:0 0 .7rem}
+.card p{margin:0 0 .8rem}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
-.chips li{font-size:.88rem;font-weight:600;padding:.15rem .65rem;border:1px solid var(--acc);border-radius:99px;color:var(--acc)}
+.chips li{font-size:.88rem;font-weight:600;padding:.15rem .6rem;border:1px solid var(--line);border-radius:99px;color:var(--mut)}
+.frame{display:flex;align-items:center;gap:.7rem;padding:.6rem .9rem;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--panel))}
+.frame i{width:9px;height:9px;border-radius:50%;background:var(--line);flex:none;box-shadow:14px 0 0 var(--line),28px 0 0 var(--line);margin-right:28px}
+.frame a{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.88rem;color:var(--mut);text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:.15rem .6rem;background:var(--panel)}
+.frame a:hover{color:var(--acc)}
+.live{font-size:.8rem;font-weight:600;color:var(--ok);white-space:nowrap}
+.live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:.4rem}
+.status{display:inline-block;font-size:.78rem;font-weight:600;padding:.1rem .6rem;border-radius:99px;margin-bottom:.7rem;border:1px solid var(--sig);color:var(--sig)}
+.status.proto{border-color:var(--acc);color:var(--acc)}
+.links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;font-weight:600}
+.two{display:grid;gap:1.4rem}
+@media (min-width:760px){.two{grid-template-columns:repeat(2,1fr)}.two.three{grid-template-columns:repeat(3,1fr)}}
 .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.4rem}
-.stack h3{font:700 1rem "Fraunces",Georgia,serif;margin:0 0 .4rem}
+.stack h3{font:700 1rem "Bricolage Grotesque",sans-serif;margin:0 0 .4rem}
 .stack ul{margin:0;padding-left:1.1rem;color:var(--mut)}
-.contact a{font-weight:600}
-@media (max-width:560px){nav a{margin:0 1rem 0 0}}
+footer{padding:2rem 0 3rem;color:var(--mut);font-size:.9rem}
+@media (max-width:560px){nav a{margin:0 1rem 0 0}.live{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -52,96 +64,129 @@ h2{font:800 1.9rem "Fraunces",Georgia,serif;margin:0 0 .4rem}
 <div class="wrap">
 <header class="top">
   <b>Benjamin Nanzer</b>
-  <nav aria-label="Secciones"><a href="#experiencia">Experiencia</a><a href="#proyectos">Proyectos</a><a href="#tecnologias">Tecnologías</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a></nav>
+  <nav aria-label="Secciones"><a href="#proyectos">Proyectos</a><a href="#tecnologias">Tecnologías</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a></nav>
 </header>
 
 <main>
 <div class="hero">
   <h1>Benjamin <span>Nanzer</span></h1>
-  <p>Estudiante de Desarrollo de Software en Santa Fe. Hago sistemas web y móviles con Java, Spring Boot, JavaScript y React, y ya publiqué una tienda online para un negocio real.</p>
+  <p>Estudiante de Desarrollo de Software en Santa Fe. Desarrollo sistemas web y móviles con Java, Spring Boot, JavaScript y React, y tengo dos sitios en producción para negocios locales.</p>
   <div class="btns">
     <a class="btn main" href="#proyectos">Ver proyectos</a>
     <a class="btn" href="https://github.com/Benjananzer">GitHub</a>
   </div>
 </div>
 
-<section id="experiencia">
-  <h2>Experiencia</h2>
-  <p class="sub">Trabajo actual.</p>
-  <article class="card exp">
-    <h3>Desarrollo web para un local</h3>
-    <p class="tag">Colaboración · En curso</p>
-    <p>Estoy ayudando a una persona cercana con la página web de su local y con un catálogo de productos para viviendas.</p>
-    <ul class="chips"><li>Página web</li><li>Catálogo de productos</li></ul>
-  </article>
+<section id="proyectos">
+  <h2>Proyectos en producción</h2>
+  <p class="sub">Sitios desarrollados para negocios reales de Franck, Santa Fe, publicados y en uso.</p>
+  <div class="two">
+    <article class="card">
+      <div class="frame"><i></i><a href="https://rumat-parfums.benjananzer93.workers.dev/">rumat-parfums.benjananzer93.workers.dev</a><span class="live">En línea</span></div>
+      <div class="body">
+        <h3>Rumat Parfums</h3>
+        <p class="tag">Tienda online para un comercio de perfumería</p>
+        <p>Tienda en línea con catálogo de fragancias, filtros por categoría, buscador y orden por precio. Incluye carrito de compras con opción de envío o retiro, cuentas de usuario con programa de puntos y un panel de administración para gestionar productos, stock, descuentos y pedidos.</p>
+        <ul class="chips"><li>JavaScript</li><li>HTML y CSS</li><li>Cloudflare</li><li>Neon</li></ul>
+        <div class="links"><a href="https://rumat-parfums.benjananzer93.workers.dev/">Visitar sitio</a><a href="https://github.com/Benjananzer/RUMAT_PARFUMS">Repositorio</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="frame"><i></i><a href="https://mathiu-barber.benjananzer93.workers.dev/">mathiu-barber.benjananzer93.workers.dev</a><span class="live">En línea</span></div>
+      <div class="body">
+        <h3>Mathiu Barber</h3>
+        <p class="tag">Reserva de turnos y fidelización para una barbería</p>
+        <p>Sitio con reserva de turnos en línea: el cliente elige servicio, día y horario, y confirma desde un enlace enviado por correo. Incorpora programa de puntos mediante código QR, ranking mensual, galería de trabajos y un panel de administración para gestionar la agenda, los horarios y los puntos.</p>
+        <ul class="chips"><li>JavaScript</li><li>Cloudflare Workers</li><li>Cloudflare R2</li><li>Neon</li></ul>
+        <div class="links"><a href="https://mathiu-barber.benjananzer93.workers.dev/">Visitar sitio</a></div>
+      </div>
+    </article>
+  </div>
 </section>
 
-<section id="proyectos">
-  <h2>Proyectos</h2>
-  <p class="sub">Personales y de la carrera.</p>
-  <div class="proj">
-    <article class="card">
-      <h3>Rumat Parfums</h3>
-      <p class="tag">Tienda online para un negocio real</p>
-      <p>Catálogo de perfumes con filtros, buscador y carrito. El dueño carga productos, stock, descuentos y fotos desde un panel de administración con contraseña, y revisa los pedidos. Está publicada y funcionando.</p>
-      <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Neon</li><li>Vercel</li></ul>
-    </article>
-    <article class="card">
+<section id="desarrollo">
+  <h2>En desarrollo y prototipos</h2>
+  <p class="sub">Proyectos en construcción y propuestas presentadas en etapa de prototipo.</p>
+  <div class="two three">
+    <article class="card"><div class="body">
+      <span class="status wip">En desarrollo</span>
+      <h3>FERAR Amoblamientos</h3>
+      <p class="tag">Sitio institucional para una fábrica de amoblamientos</p>
+      <p>Sitio web para una fábrica de amoblamientos personalizados de Franck. Contempla presentación de la empresa, galería de trabajos realizados, datos de contacto y un catálogo de productos para el hogar con filtros.</p>
+      <ul class="chips"><li>HTML y CSS</li><li>JavaScript</li></ul>
+    </div></article>
+    <article class="card"><div class="body">
+      <span class="status wip">En desarrollo</span>
+      <h3>Varden</h3>
+      <p class="tag">Tienda online de perfumería</p>
+      <p>Sitio de comercio electrónico para un negocio de perfumería, con catálogo de productos, carrito de compras y panel de administración.</p>
+      <ul class="chips"><li>JavaScript</li><li>Cloudflare</li><li>Neon</li></ul>
+    </div></article>
+    <article class="card"><div class="body">
+      <span class="status proto">Prototipo</span>
+      <h3>Gestión de turnos médicos</h3>
+      <p class="tag">Proyecto grupal para dispensarios de Santa Fe</p>
+      <p>Sistema para la gestión de turnos médicos en dispensarios de Santa Fe. El grupo desarrolló un prototipo funcional con más de 17 casos de uso documentados y lo presentó ante inversores.</p>
+      <ul class="chips"><li>Prototipo HTML</li><li>Casos de uso</li><li>Scrum</li></ul>
+      <div class="links"><a href="https://drive.google.com/drive/folders/1Yfz83AvzQvnemDZUAzh5VqOqw0yn3t7s">Ver documentación</a></div>
+    </div></article>
+  </div>
+</section>
+
+<section id="academicos">
+  <h2>Proyectos de la carrera</h2>
+  <p class="sub">Trabajos individuales y grupales desarrollados en el IES Santa Fe.</p>
+  <div class="two three">
+    <article class="card"><div class="body">
       <h3>Sistema de reservas de alojamientos</h3>
-      <p class="tag">Proyecto grupal de la carrera</p>
-      <p>Aplicación para publicar alojamientos y reservarlos. Tiene registro e inicio de sesión, catálogo, calendario y reservas recibidas. Mi parte incluyó el frontend con validaciones y el manejo de datos en JSON.</p>
-      <ul class="chips"><li>HTML</li><li>JavaScript</li><li>Spring Boot</li><li>JSON</li></ul>
-    </article>
-    <article class="card">
+      <p class="tag">Proyecto grupal</p>
+      <p>Plataforma para publicar y reservar alojamientos, con registro, inicio de sesión, catálogo, calendario y reservas recibidas. Participé en el frontend, con validaciones y manejo de datos en JSON.</p>
+      <ul class="chips"><li>HTML</li><li>JavaScript</li><li>Spring Boot</li></ul>
+    </div></article>
+    <article class="card"><div class="body">
       <h3>Torneo de fútbol amateur</h3>
       <p class="tag">Proyecto integrador grupal</p>
-      <p>App móvil para seguir una liga: partidos, equipos y estadísticas, con un acceso de administrador para gestionar partidos y equipos. Conectada a un backend propio y a una base de datos modelada por el grupo.</p>
+      <p>Aplicación móvil para gestionar una liga: partidos, equipos y estadísticas, con acceso de administrador. Se conecta a un backend propio y a una base de datos diseñada por el grupo.</p>
       <ul class="chips"><li>React Native</li><li>Expo</li><li>Spring Boot</li></ul>
-    </article>
-    <article class="card">
-      <h3>Sistema de gestión de turnos médicos</h3>
-      <p class="tag">Proyecto grupal con compañeros</p>
-      <p>Proyecto en equipo de cuatro integrantes sobre la gestión de turnos médicos. En el Drive está la documentación completa: el equipo, la idea, el proyecto y las conclusiones.</p>
-      <ul class="chips"><li>Trabajo en equipo</li><li>Documentación</li></ul>
-      <p style="margin:.8rem 0 0"><a href="https://drive.google.com/drive/folders/1Yfz83AvzQvnemDZUAzh5VqOqw0yn3t7s" target="_blank" rel="noopener">Ver proyecto en Drive</a></p>
-    </article>
-    <article class="card">
+    </div></article>
+    <article class="card"><div class="body">
       <h3>Plan de pruebas de OpenLodge</h3>
       <p class="tag">Trabajo grupal, rol de Tester</p>
-      <p>Plan de pruebas completo de un sistema de reservas de alojamientos: casos de prueba y documentación entregada en PDF y Excel.</p>
-      <ul class="chips"><li>Testing</li><li>QA</li><li>Excel</li></ul>
-    </article>
+      <p>Elaboración del plan de pruebas de un sistema de reservas: diseño de casos de prueba y documentación entregada en formatos PDF y Excel.</p>
+      <ul class="chips"><li>Testing</li><li>QA</li></ul>
+    </div></article>
   </div>
 </section>
 
 <section id="tecnologias">
   <h2>Tecnologías</h2>
-  <p class="sub">Lo que usé en los proyectos de arriba.</p>
+  <p class="sub">Las que utilicé en los proyectos anteriores.</p>
   <div class="stack">
     <div><h3>Lenguajes</h3><ul><li>Java</li><li>JavaScript</li><li>HTML y CSS</li></ul></div>
     <div><h3>Frontend</h3><ul><li>React</li><li>React Native con Expo</li></ul></div>
     <div><h3>Backend y datos</h3><ul><li>Spring Boot</li><li>Node.js</li><li>Bases de datos relacionales</li><li>Neon</li></ul></div>
-    <div><h3>Herramientas</h3><ul><li>Git y GitHub</li><li>Vercel</li><li>Plan de pruebas</li></ul></div>
+    <div><h3>Infraestructura y herramientas</h3><ul><li>Cloudflare (Workers y R2)</li><li>Git y GitHub</li><li>Plan de pruebas</li></ul></div>
   </div>
 </section>
 
 <section id="formacion">
   <h2>Formación</h2>
-  <div class="card" style="margin-top:1rem">
+  <div class="card" style="margin-top:1rem"><div class="body">
     <h3>Tecnicatura en Desarrollo de Software</h3>
-    <p class="tag" style="margin:0">IES Santa Fe · Cursando 2º año</p>
-  </div>
-  <p style="margin:1rem 0 0;color:var(--mut)"><b>Idiomas:</b> español nativo, inglés técnico.</p>
+    <p class="tag" style="margin:0">IES Santa Fe · Cursando 3º año</p>
+  </div></div>
+  <p style="margin:1rem 0 0;color:var(--mut)"><b>Idiomas:</b> español nativo, inglés técnico (en curso).</p>
 </section>
 
-<section id="contacto" class="contact">
+<section id="contacto">
   <h2>Contacto</h2>
-  <p class="sub">Franck, Santa Fe. Busco una pasantía para sumar experiencia real en desarrollo.</p>
+  <p class="sub">Franck, Santa Fe. Busco una pasantía para continuar mi formación en un entorno profesional de desarrollo.</p>
   <p><a href="mailto:benjananzer93@gmail.com">benjananzer93@gmail.com</a><br>
   <a href="https://github.com/Benjananzer">github.com/Benjananzer</a><br>
   Teléfono: 3424365982</p>
 </section>
 </main>
+<footer>Benjamin Nanzer · 2026</footer>
 </div>
 </body>
 </html>
